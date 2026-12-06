@@ -38,4 +38,5 @@ Works on any static host (Cloudflare Pages, Netlify, nginx) too.
 - Stylesheet rewritten readable, dead rules from v3/v4 removed.
 - Earlier-work cards: action row on every card (screenshot, Google Play / demo / source where public, "private" label where not).
 - All text now meets WCAG AA contrast; minimum text size raised to ~11px.
+- Added Xbox Wireless Helper (Decky Loader plugin) to Selected work.
 - Lab icons replaced with consistent SVG line icons.

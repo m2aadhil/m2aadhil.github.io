@@ -203,6 +203,7 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--accent); outlin
 .project-featured .project-copy { align-self: center; padding: 46px; }
 .project-featured .project-title-row h3 { font-size: 44px; }
 .project-featured .project-copy > p { font-size: 15px; }
+.project-featured-reverse .project-visual { order: 2; }
 
 .project-visual { position: relative; height: 380px; overflow: hidden; display: flex; align-items: center; justify-content: center; isolation: isolate; }
 .shot-dark { background: radial-gradient(circle at 75% 30%, #2b4449, transparent 60%), #0c1515; }
@@ -255,6 +256,26 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--accent); outlin
 .code-lines em { color: #d7a489; font-style: normal; }
 .code-lines s { color: #cedfae; text-decoration: none; }
 .code-lines .c { color: #94ab9b; }
+
+/* Xbox Wireless Helper console */
+.console-visual { background: radial-gradient(circle at 78% 24%, #1f5130, transparent 62%), #101a13; }
+.console-window {
+  width: 84%; overflow: hidden;
+  background: #0b120d; border: 1px solid #2c4a33; border-radius: 9px;
+  box-shadow: 0 24px 40px rgba(0, 0, 0, .35);
+  transform: translateY(14px) rotate(-1.5deg);
+}
+.console-window .code-caption { background: #17241a; color: #b5cbb6; }
+.console-lines { padding: 20px 20px 6px; font: 13px/2 var(--mono); color: #d4e4d3; }
+.console-lines p { margin: 0; }
+.console-lines .ok { display: inline-block; width: 18px; color: #6fcf7f; }
+.escalation {
+  list-style: none; counter-reset: step; display: flex; flex-wrap: wrap; gap: 8px;
+  margin: 0; padding: 14px 20px 26px; border-top: 1px dashed #2c4a33;
+  font: 11px/1.4 var(--mono); color: #a8c0a9;
+}
+.escalation li { counter-increment: step; padding: 4px 9px; border: 1px solid #2f4a35; border-radius: 3px; }
+.escalation li::before { content: counter(step) " · "; color: #6fcf7f; }
 
 /* Platform metrics card */
 .metrics-visual { background: #e5e6dd; }
@@ -396,6 +417,7 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--accent); outlin
   .job { grid-template-columns: 170px 1fr; gap: 25px; }
   .experience-footer { padding-left: 195px; }
   .project-featured { grid-template-columns: 1fr; }
+  .project-featured-reverse .project-visual { order: 0; }
   .project-featured .project-copy { padding: 30px 31px 34px; }
   .project-featured .project-title-row h3 { font-size: 36px; }
   .archive-grid, .quote-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
